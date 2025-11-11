@@ -1,0 +1,60 @@
+# ───────────────────────────────
+# Node & TypeScript
+# ───────────────────────────────
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# ───────────────────────────────
+# Logs & temporários
+# ───────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.tmp/
+.temp/
+.DS_Store
+
+# ───────────────────────────────
+# Ambiente & configurações locais
+# ───────────────────────────────
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ───────────────────────────────
+# IDEs & editores
+# ───────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ───────────────────────────────
+# Docker (opcional)
+# ───────────────────────────────
+docker/data/
+docker/tmp/
+*.pid
+
+# ───────────────────────────────
+# Banco de dados / ORM
+# ───────────────────────────────
+drizzle/migrations/.snapshot
+drizzle/migrations/*.sql-journal
+drizzle/*.sqlite
+*.db
+*.sqlite
+*.sqlite3
+
+# ───────────────────────────────
+# Sistema operacional
+# ───────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
